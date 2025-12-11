@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сибирский парк - Садоводческий центр</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="resources/favicon.png">
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Сибирский парк</span>
+                </a>
+                
+                <nav class="nav" id="nav">
+                    <a href="index.html">Главная</a>
+                    <a href="catalog.html">Каталог</a>
+                    <a href="about.html">О компании</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+                
+                <div class="mobile-menu-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url('/img/hero-garden.png'); background-size: cover; background-position: center;">
+    <div class="container">
+        <div class="hero-content fade-in-up">
+            <h1>Добро пожаловать в Сибирский парк</h1>
+            <p>Ваш надежный партнер в создании красивого и здорового сада. Профессиональные решения для сибирских условий.</p>
+            <div class="hero-buttons">
+                <a href="catalog.html" class="btn">Перейти в каталог</a>
+                <a href="contacts.html" class="btn btn-secondary">Связаться с нами</a>
+            </div>
+            </div>
+    </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2>Почему выбирают нас</h2>
+                <p class="mb-3">Более 15 лет помогаем жителям Новосибирска создавать красивые сады</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Качественные растения</h3>
+                    <p>Сорта, адаптированные к сибирскому климату. Гарантия приживаемости.</p>
+                </div>
+                
+                
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Экологичные удобрения</h3>
+                    <p>Безопасные органические удобрения для здорового урожая.</p>
+                </div>
+                
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3>Ландшафтный дизайн</h3>
+                    <p>Индивидуальные проекты озеленения. От консультации до реализации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--natural-beige);">
+        <div class="container">
+            <div class="text-center">
+                <h2>Популярные товары</h2>
+                <p class="mb-3">Лучшие предложения этого сезона</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card fade-in-up">
+                    <img src="/img/elll.JPG" alt="Ель колючая Glauca" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Ель колючая 'Glauca'</h3>
+                        <div class="product-price">450 ₽</div>
+                        <p class="product-description">Хвойный саженец высотой 40-60 см. Морозостойкая.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in-up">
+                    <img src="/img/apple.jpg" alt="Яблоня Сибирская звезда" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Яблоня 'Сибирская звезда'</h3>
+                        <div class="product-price">890 ₽</div>
+                        <p class="product-description">Зимостойкий сорт. Плоды крупные, сладкие.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card fade-in-up">
+                    <img src="/img/biohumus.jpg" alt="Биогумус органическое удобрение" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Биогумус 40 л</h3>
+                        <div class="product-price">280 ₽</div>
+                        <p class="product-description">100% органическое удобрение. Универсальное применение.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <a href="catalog.html" class="btn">Смотреть весь каталог</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2>Отзывы наших клиентов</h2>
+                <p class="mb-3">Реальные истории от людей, которые доверили нам свой сад</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card fade-in-up">
+                    <div class="rating">★★★★★</div>
+                    <p>"Обратились в Сибирский парк за ландшафтным дизайном. Результат превзошел все ожидания! Теперь у нас на участке настоящий сад мечты."</p>
+                    <div class="review-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Мария Иванова" class="author-avatar">
+                        <div>
+                            <strong>Мария Иванова</strong>
+                            <div>г. Новосибирск</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in-up">
+                    <div class="rating">★★★★★</div>
+                    <p>"Покупаю растения только здесь. Очень нравится качество саженцев - все приживается отлично. Особенно порадовала коллекция хвойных."</p>
+                    <div class="review-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Алексей Петров" class="author-avatar">
+                        <div>
+                            <strong>Алексей Петров</strong>
+                            <div>пос. Кольцово</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card fade-in-up">
+                    <div class="rating">★★★★★</div>
+                    <p>"Заказывали у Сибирского парка автоматический полив для дачи. Система работает отлично. Консультанты очень грамотные. Спасибо!"</p>
+                    <div class="review-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Елена Сидорова" class="author-avatar">
+                        <div>
+                            <strong>Елена Сидорова</strong>
+                            <div>г. Бердск</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--natural-beige);">
+        <div class="container">
+            <div class="text-center">
+                <h2>Свяжитесь с нами</h2>
+                <p class="mb-3">Готовы ответить на все ваши вопросы</p>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Телефоны:</strong><br>
+                        <a href="tel:+79628358132">+7 (962) 835-81-32</a><br>
+                        <a href="tel:+79139178021">+7 (913) 917-80-21</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <strong>WhatsApp:</strong><br>
+                        <a href="https://wa.me/79130075327">+7 (913) 007-53-27</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:sibpark@bk.ru">sibpark@bk.ru</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Режим работы:</strong><br>
+                        Ежедневно 8:00-20:00<br>
+                        Без обеда и выходных
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <a href="contacts.html" class="btn">Показать на карте</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>О компании</h3>
+                    <p>Сибирский парк - ведущий садоводческий центр Новосибирска. Более 15 лет помогаем создавать красивые и здоровые сады.</p>
+                </div>
+                
+                <div>
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Мочищенское шоссе 1, корпус 2</p>
+                    <p><i class="fas fa-phone"></i> +7 (962) 835-81-32</p>
+                    <p><i class="fas fa-envelope"></i> sibpark@bk.ru</p>
+                </div>
+                
+                <div>
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="catalog.html">Каталог товаров</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3>Мессенджеры</h3>
+                    <p><a href="https://wa.me/79130075327" style="color: #25D366;"><i class="fab fa-whatsapp"></i> WhatsApp</a></p>
+                    <p><a href="mailto:sibpark@bk.ru"><i class="fas fa-envelope"></i> Email</a></p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Сибирский парк. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

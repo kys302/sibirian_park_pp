@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Сибирский парк</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="resources/favicon.png">
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Сибирский парк</span>
+                </a>
+                
+                <nav class="nav" id="nav">
+                    <a href="index.html">Главная</a>
+                    <a href="catalog.html">Каталог</a>
+                    <a href="about.html">О компании</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+                
+                <div class="mobile-menu-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="background: #4A7C59; padding-top: 120px; min-height: 300px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Контакты</h1>
+                <p>Всегда рады помочь вам создать идеальный сад</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2>Свяжитесь с нами</h2>
+                <p>Наши специалисты готовы ответить на все ваши вопросы</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Адрес</h3>
+                    <p><strong>г. Новосибирск</strong></p>
+                    <p>Мочищенское шоссе 1, корпус 2</p>
+                    <p>Остановка "Садовый центр"</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Телефоны</h3>
+                    <p><a href="tel:+79628358132">+7 (962) 835-81-32</a></p>
+                    <p><a href="tel:+79139178021">+7 (913) 917-80-21</a></p>
+                    <p>Звоните ежедневно с 8:00 до 20:00</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/79130075327">+7 (913) 007-53-27</a></p>
+                    <p>Быстрая связь и консультации</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:sibpark@bk.ru">sibpark@bk.ru</a></p>
+                    <p>Для заказов и консультаций</p>
+                </div>
+            </div>
+            
+            <div class="working-hours">
+                <h3><i class="fas fa-clock"></i> Режим работы</h3>
+                <div class="hours">Ежедневно с 8:00 до 20:00</div>
+                <p>Без обеда и выходных</p>
+                <p>Круглогодично, включая праздничные дни</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--natural-beige);">
+        <div class="container">
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <h3><i class="fas fa-map-marked-alt"></i> Как нас найти</h3>
+                        
+                        <div class="real-map">
+                            <iframe 
+                                src="https://yandex.ru/map-widget/v1/?ll=82.893846%2C55.088396&mode=poi&poi%5Bpoint%5D=82.893778%2C55.088827&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D1094833028&z=18"
+                                width="100%" 
+                                height="400" 
+                                style="border: 1px solid #e0e0e0; border-radius: 8px;"
+                                allowfullscreen="true"
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        
+                        <div class="map-info" style="margin-top: 2rem;">
+                            <div class="map-info-item">
+                                <i class="fas fa-car"></i>
+                                <div>
+                                    <strong>На автомобиле:</strong>
+                                    <p>По Мочищенскому шоссе, 15 минут от центра города</p>
+                                </div>
+                            </div>
+                            
+                            <div class="map-info-item">
+                                <i class="fas fa-bus"></i>
+                                <div>
+                                    <strong>Общественный транспорт:</strong>
+                                    <p>Автобусы: 5, 147, 53, маршруты 65, 9</p>
+                                </div>
+                            </div>
+                            
+                            <div class="map-info-item">
+                                <i class="fas fa-parking"></i>
+                                <div>
+                                    <strong>Парковка:</strong>
+                                    <p>Бесплатная парковка для клиентов на 50 машиномест</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <h2>Форма обратной связи</h2>
+                <p>Оставьте заявку и мы свяжемся с вами</p>
+            </div>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Тема обращения</label>
+                    <select id="subject" name="subject">
+                        <option value="">Выберите тему</option>
+                        <option value="consultation">Консультация</option>
+                        <option value="order">Заказ товаров</option>
+                        <option value="service">Услуги</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Сообщение *</label>
+                    <textarea id="message" name="message" required placeholder="Расскажите подробнее о вашем запросе..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="privacy" required>
+                        Я согласен на обработку персональных данных
+                    </label>
+                </div>
+                
+                <div class="text-center">
+                    <button type="submit" class="btn">
+                        <i class="fas fa-paper-plane"></i> Отправить сообщение
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>О компании</h3>
+                    <p>Сибирский парк - ведущий садоводческий центр Новосибирска.</p>
+                </div>
+                
+                <div>
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Мочищенское шоссе 1, корпус 2</p>
+                    <p><i class="fas fa-phone"></i> +7 (962) 835-81-32</p>
+                    <p><i class="fas fa-envelope"></i> sibpark@bk.ru</p>
+                </div>
+                
+                <div>
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="catalog.html">Каталог товаров</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Сибирский парк. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

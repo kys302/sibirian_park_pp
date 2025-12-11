@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Сибирский парк</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="resources/favicon.png">
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Сибирский парк</span>
+                </a>
+                
+                <nav class="nav" id="nav">
+                    <a href="index.html">Главная</a>
+                    <a href="catalog.html">Каталог</a>
+                    <a href="about.html">О компании</a>
+                    <a href="contacts.html">Контакты</a>
+                </nav>
+                
+                <div class="mobile-menu-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="background: #4A7C59; padding-top: 120px; min-height: 300px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Каталог товаров</h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="products-grid" id="productsContainer">
+                <div class="product-card" data-category="plants" data-price="450">
+                    <img src="/img/elll.JPG" alt="Ель колючая Glauca" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Ель колючая 'Glauca'</h3>
+                        <div class="product-price">450 ₽</div>
+                        <p class="product-description">Хвойный саженец высотой 40-60 см. Морозостойкая.</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; margin-top: 1rem;">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="plants" data-price="890">
+                    <img src="/img/apple.jpg" alt="Яблоня Сибирская звезда" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Яблоня 'Сибирская звезда'</h3>
+                        <div class="product-price">890 ₽</div>
+                        <p class="product-description">Зимостойкий сорт. Плоды крупные, сладкие.</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; margin-top: 1rem;">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="tools" data-price="1200">
+                    <img src="/img/secator.jpg" alt="Секатор FELCO 2" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Секатор FELCO 2</h3>
+                        <div class="product-price">1,200 ₽</div>
+                        <p class="product-description">Швейцарский секатор с высококачественной сталью.</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; margin-top: 1rem;">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="plants" data-price="320">
+                    <img src="/img/smorodina.jpg" alt="Смородина черная Багира" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Смородина черная 'Багира'</h3>
+                        <div class="product-price">320 ₽</div>
+                        <p class="product-description">Кустарник высотой 1-1.5 м. Крупные ягоды, богатые витаминами.</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; margin-top: 1rem;">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="plants" data-price="650">
+                    <img src="/img/roza.jpg" alt="Роза Флорибунда Сибирская красавица" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Роза Флорибунда 'Сибирская красавица'</h3>
+                        <div class="product-price">650 ₽</div>
+                        <p class="product-description">Морозостойкая роза с крупными ярко-красными цветами.</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; margin-top: 1rem;">Подробнее</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="fertilizers" data-price="280">
+                    <img src="/img/biohumus.jpg" alt="Биогумус органическое удобрение" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">Биогумус 40 л</h3>
+                        <div class="product-price">280 ₽</div>
+                        <p class="product-description">100% органическое удобрение. Универсальное применение.</p>
+                        <button class="btn" style="padding: 0.5rem 1rem; margin-top: 1rem;">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-phone-alt"></i>
+            </div>
+            <h3>Свяжитесь с нами</h3>
+            <p>Для получения подробной информации о товаре свяжитесь с нами:</p>
+            
+            <div class="contact-info-modal">
+                <div class="contact-item-modal">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Телефоны:</strong><br>
+                        <a href="tel:+79628358132">+7 (962) 835-81-32</a><br>
+                        <a href="tel:+79139178021">+7 (913) 917-80-21</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item-modal">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <strong>WhatsApp:</strong><br>
+                        <a href="https://wa.me/79130075327">+7 (913) 007-53-27</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item-modal">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email:</strong><br>
+                        <a href="mailto:sibpark@bk.ru">sibpark@bk.ru</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>О компании</h3>
+                    <p>Сибирский парк - ведущий садоводческий центр Новосибирска.</p>
+                </div>
+                
+                <div>
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Мочищенское шоссе 1, корпус 2</p>
+                    <p><i class="fas fa-phone"></i> +7 (962) 835-81-32</p>
+                    <p><i class="fas fa-envelope"></i> sibpark@bk.ru</p>
+                </div>
+                
+                <div>
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="catalog.html">Каталог товаров</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Сибирский парк. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
